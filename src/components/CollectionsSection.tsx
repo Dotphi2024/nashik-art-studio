@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import {
   ThumbsUp,
   Heart,
@@ -81,13 +82,13 @@ export default function CollectionsSection({
               </h2>
             </div>
 
-            <a
-              href="https://nashikartfoundation.com/demo/all_collection/0/0/0"
+            <Link
+              href="/gallery"
               className="editorial-link inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#12182b] hover:text-[#d94e34] transition-colors self-start md:self-auto"
             >
               <span>View More Collections</span>
               <ChevronRight className="h-4 w-4 text-[#d94e34]" />
-            </a>
+            </Link>
           </Reveal>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">

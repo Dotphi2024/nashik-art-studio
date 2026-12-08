@@ -25,9 +25,8 @@ export const metadata: Metadata = {
   description:
     "Nashik Art Foundation — Art Promotion, Art Conservation, and Art Education.",
   icons: {
-    icon: "https://nashikartfoundation.com/demo/assets/img/7a492d626c3a338a541fb586ea1ab0e9.jpg",
-    apple:
-      "https://nashikartfoundation.com/demo/assets/images/favicon/apple-touch-icon.png",
+    icon: "/assets/img/7a492d626c3a338a541fb586ea1ab0e9.jpg",
+    apple: "/assets/images/favicon/apple-touch-icon.png",
   },
 };
 

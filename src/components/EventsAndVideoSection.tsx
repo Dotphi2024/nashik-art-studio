@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import {
   Play,
   Check,
@@ -106,13 +107,13 @@ export default function EventsAndVideoSection() {
               </div>
 
               <div className="flex flex-wrap items-center justify-between gap-4 pt-2">
-                <a
-                  href="https://nashikartfoundation.com/demo/upcoming_events"
+                <Link
+                  href="/events"
                   className="editorial-link inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-[#141e3c] hover:text-[#d94e34] transition-colors"
                 >
                   <Calendar className="h-4 w-4 text-[#d94e34]" />
                   <span>View All Upcoming Events</span>
-                </a>
+                </Link>
 
                 <div className="flex items-center gap-3">
                   <button
@@ -122,12 +123,12 @@ export default function EventsAndVideoSection() {
                   >
                     Watch Video
                   </button>
-                  <a
-                    href="https://nashikartfoundation.com/demo/membership"
+                  <Link
+                    href="/membership"
                     className="magnetic-btn bg-[#d94e34] px-6 py-2.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#141e3c] hover:text-[#f9f5ec]"
                   >
                     Join Now
-                  </a>
+                  </Link>
                 </div>
               </div>
             </div>

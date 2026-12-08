@@ -191,12 +191,12 @@ export default function SiteFooter() {
             <ul className="grid grid-cols-2 gap-x-4 gap-y-3 text-xs font-semibold text-zinc-300">
               {FOOTER_LINKS.map((link) => (
                 <li key={link.label}>
-                  <a
+                  <Link
                     href={link.href}
                     className="inline-block py-1 hover:text-[#d94e34] transition-colors"
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>

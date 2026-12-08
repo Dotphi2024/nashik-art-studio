@@ -70,9 +70,9 @@ export default function SiteHeader({
               </button>
             </div>
 
-            <a
-              href="https://nashikartfoundation.com/demo/cart"
-              title="View Cart"
+            <Link
+              href="/gallery"
+              title="View Gallery & Cart"
               className="flex items-center gap-1.5 bg-[#1c294f] text-[#f9f5ec] px-3 py-0.5 border border-white/10 hover:border-[#d94e34] hover:text-[#d94e34] transition-colors"
             >
               <ShoppingCart className="h-3.5 w-3.5 text-[#d94e34]" />
@@ -81,7 +81,7 @@ export default function SiteHeader({
                   ? "(Empty)"
                   : `(${cartCount} ${cartCount === 1 ? "Item" : "Items"})`}
               </span>
-            </a>
+            </Link>
           </div>
         </div>
       </div>
@@ -140,12 +140,12 @@ export default function SiteHeader({
                   <ul className="invisible opacity-0 group-hover:visible group-hover:opacity-100 transition-all duration-200 absolute left-0 top-full mt-1 w-56 bg-[#141e3c] text-[#f9f5ec] py-2 shadow-2xl border border-white/10 border-t-2 border-t-[#d94e34] z-50 origin-top scale-95 group-hover:scale-100">
                     {item.children.map((sub) => (
                       <li key={sub.label}>
-                        <a
+                        <Link
                           href={sub.href}
                           className="block px-4 py-2.5 text-xs font-semibold tracking-wider normal-case hover:bg-[#d94e34] hover:text-white transition-all duration-200 hover:pl-5"
                         >
                           {sub.label}
-                        </a>
+                        </Link>
                       </li>
                     ))}
                   </ul>
@@ -219,27 +219,28 @@ export default function SiteHeader({
                     {openMobileDropdown === item.label && (
                       <div className="pl-4 pb-2 space-y-1">
                         {item.children.map((sub) => (
-                          <a
+                          <Link
                             key={sub.label}
                             href={sub.href}
+                            onClick={() => setMobileMenuOpen(false)}
                             className="block py-1.5 text-xs text-[#464d5e] hover:text-[#d94e34]"
                           >
                             {sub.label}
-                          </a>
+                          </Link>
                         ))}
                       </div>
                     )}
                   </>
                 ) : (
-                  <a
+                  <Link
                     href={item.href}
                     onClick={() => setMobileMenuOpen(false)}
                     className={`block px-2 py-2.5 text-sm font-semibold ${
-                      item.current ? "text-[#d94e34]" : "text-[#141e3c]"
+                      pathname === item.href ? "text-[#d94e34]" : "text-[#141e3c]"
                     }`}
                   >
                     {item.label}
-                  </a>
+                  </Link>
                 )}
               </div>
             ))}

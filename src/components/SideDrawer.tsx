@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { X, MapPin, Phone, Mail, Clock } from "lucide-react";
 import { ASSETS } from "@/data/nashikArtData";
 
@@ -51,12 +52,13 @@ export default function SideDrawer({ open, onClose }: SideDrawerProps) {
             Desires to obtain pain of itself, because it is pain, but because
             occasionally circumstances occur some great pleasure.
           </p>
-          <a
-            href="https://nashikartfoundation.com/demo/contact"
+          <Link
+            href="/contact"
+            onClick={onClose}
             className="inline-block bg-[#d94e34] px-6 py-3 text-xs font-bold uppercase tracking-widest text-white border border-transparent hover:bg-[#1c294f] hover:border-[#d94e34] hover:text-[#f9f5ec] transition-colors"
           >
             Get Consultation
-          </a>
+          </Link>
         </div>
 
         <hr className="my-8 border-[#d94e34]/20" />

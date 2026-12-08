@@ -6,13 +6,6 @@ const nextConfig: NextConfig = {
   partialPrefetching: true,
   images: {
     unoptimized: true,
-    remotePatterns: [
-      {
-        protocol: "https",
-        hostname: "nashikartfoundation.com",
-        pathname: "/demo/**",
-      },
-    ],
   },
   turbopack: {
     rules: {

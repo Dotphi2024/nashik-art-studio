@@ -76,15 +76,15 @@ export interface NavItem {
 }
 
 export const ASSETS = {
-  logo: "https://nashikartfoundation.com/demo/assets/images/resources/logo.png",
+  logo: "/assets/images/resources/logo.png",
   sideMenuLogo:
-    "https://nashikartfoundation.com/demo/assets/img/cf25711a78d50f5bbd02238215066038.png",
+    "/assets/img/cf25711a78d50f5bbd02238215066038.png",
   aboutImage1:
-    "https://nashikartfoundation.com/demo/assets/img/45FLKV_qIbTR5_VpfdL3_lVcMe6_416706.jpg",
+    "/assets/img/45FLKV_qIbTR5_VpfdL3_lVcMe6_416706.jpg",
   aboutImage2:
-    "https://nashikartfoundation.com/demo/assets/img/Y3I2ch_t2SgU7_4JNgXW_3cw8iM_626123.jpg",
+    "/assets/img/Y3I2ch_t2SgU7_4JNgXW_3cw8iM_626123.jpg",
   videoPoster:
-    "https://nashikartfoundation.com/demo/assets/img/0d29c44b8daacb4ff66d78312bd200dd.jpg",
+    "/assets/img/0d29c44b8daacb4ff66d78312bd200dd.jpg",
   videoUrl: "https://www.youtube.com/watch?v=H3uc-lPhXN0",
   youtubeEmbedUrl: "https://www.youtube.com/embed/H3uc-lPhXN0?autoplay=1",
 };
@@ -98,11 +98,11 @@ export const NAV_ITEMS: NavItem[] = [
       { label: "About Us", href: "/about" },
       {
         label: "Vision/Mission",
-        href: "https://nashikartfoundation.com/demo/home/vision_mission",
+        href: "/about#vision",
       },
       {
         label: "History",
-        href: "https://nashikartfoundation.com/demo/home/history",
+        href: "/about#history",
       },
     ],
   },
@@ -124,7 +124,7 @@ export const NAV_ITEMS: NavItem[] = [
       },
       {
         label: "Videos",
-        href: "https://nashikartfoundation.com/demo/all-videos/0/0",
+        href: "/events",
       },
     ],
   },
@@ -134,11 +134,11 @@ export const NAV_ITEMS: NavItem[] = [
     children: [
       {
         label: "English Blog",
-        href: "https://nashikartfoundation.com/demo/all_english_blog",
+        href: "/blog#blog",
       },
       {
         label: "Marathi Blog",
-        href: "https://nashikartfoundation.com/demo/all_marathi_blog",
+        href: "/blog#marathi-blog",
       },
     ],
   },
@@ -148,35 +148,35 @@ export const NAV_ITEMS: NavItem[] = [
     children: [
       {
         label: "Virtual Events",
-        href: "https://nashikartfoundation.com/demo/Virtual-event",
+        href: "/events#events",
       },
       {
         label: "Events",
-        href: "https://nashikartfoundation.com/demo/event-news",
+        href: "/events",
       },
       {
         label: "Local Events",
-        href: "https://nashikartfoundation.com/demo/local-event",
+        href: "/events#events",
       },
       {
         label: "Weekly Events",
-        href: "https://nashikartfoundation.com/demo/weekly-event",
+        href: "/events#events",
       },
       {
         label: "Monthly Events",
-        href: "https://nashikartfoundation.com/demo/monthly-event",
+        href: "/events#events",
       },
       {
         label: "Yearly Events",
-        href: "https://nashikartfoundation.com/demo/yearly-event",
+        href: "/events#events",
       },
       {
         label: "Memorable Events",
-        href: "https://nashikartfoundation.com/demo/memorable-event",
+        href: "/events#events",
       },
       {
         label: "News Events",
-        href: "https://nashikartfoundation.com/demo/news-event",
+        href: "/events#events",
       },
     ],
   },
@@ -187,7 +187,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 0,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/banner/a5022ec924fb407771ce9523c8c8382b.jpg",
+      "/assets/img/banner/a5022ec924fb407771ce9523c8c8382b.jpg",
     tagLine: "!",
     title: ".",
     text: ".",
@@ -196,7 +196,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 2,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/banner/bdf267f3972451193d7e26ed0519a5b4.jpg",
+      "/assets/img/banner/bdf267f3972451193d7e26ed0519a5b4.jpg",
     tagLine: "Art Promotion!",
     title: "World’s Leading Museum of History Over 2.3 k Collection.",
     text: "Let Your Inner Light Grow With the Silence of History.",
@@ -205,7 +205,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 4,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/banner/91d71d0fabe66acea9647fafbe8034ff.jpg",
+      "/assets/img/banner/91d71d0fabe66acea9647fafbe8034ff.jpg",
     tagLine: "Art Education!",
     title: "Discover the Treasures of Indian Soil .",
     text: "US Based Historical & Art Musium Founded By Jorge Mckey in 1969.",
@@ -214,7 +214,7 @@ export const HERO_SLIDES: HeroSlide[] = [
   {
     id: 6,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/banner/a799a18cef03bb3f9918e1ba68fec83e.jpg",
+      "/assets/img/banner/a799a18cef03bb3f9918e1ba68fec83e.jpg",
     tagLine: "Art Conservation !",
     title: "One of the Finest Collections of Indian Sculpture Art.",
     text: "Through November 12 (Tuesday) - 18 (Monday), 2019..",
@@ -226,12 +226,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 15,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/ec1e6415f11b9dd2f3219c9699431688.jpg",
+      "/assets/img/photo_gallery/photos/ec1e6415f11b9dd2f3219c9699431688.jpg",
     title: "MS Machined Components",
     medium: "Photograph",
     size: "9x6",
     artistName: "Sachin Patil",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/150",
+    artistHref: "/artists",
     price: 10,
     likes: 175,
     views: 11,
@@ -240,12 +240,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 28,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/ba7e9329d85edcf6aa1ae9e81f9e7765.jpg",
+      "/assets/img/photo_gallery/photos/ba7e9329d85edcf6aa1ae9e81f9e7765.jpg",
     title: "123",
     medium: "Oil on Canvas",
     size: "20x10",
     artistName: "Sachin Patil",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/150",
+    artistHref: "/artists",
     price: 300,
     likes: 135,
     views: 13,
@@ -254,12 +254,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 3,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/39d739fcedd3306ad8f0adee0ae9f7e0.jpg",
+      "/assets/img/photo_gallery/photos/39d739fcedd3306ad8f0adee0ae9f7e0.jpg",
     title: "Brushess",
     medium: "Test",
     size: "12",
     artistName: "",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/141",
+    artistHref: "/artists",
     price: 500,
     likes: 10,
     views: 29,
@@ -268,12 +268,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 27,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/145f5576c7b3aaaa2b865533e2e810e8.jpg",
+      "/assets/img/photo_gallery/photos/145f5576c7b3aaaa2b865533e2e810e8.jpg",
     title: "ABC",
     medium: "Oil on Canvas",
     size: "15x20",
     artistName: "Sachin Patil",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/150",
+    artistHref: "/artists",
     price: 500,
     likes: 35,
     views: 7,
@@ -282,12 +282,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 29,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/4c41ab0d249543ed644ce7ddf1502175.jpg",
+      "/assets/img/photo_gallery/photos/4c41ab0d249543ed644ce7ddf1502175.jpg",
     title: "XYZ",
     medium: "Oil on Canvas",
     size: "20x10",
     artistName: "Sachin Patil",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/150",
+    artistHref: "/artists",
     price: 300,
     likes: 7,
     views: 12,
@@ -296,12 +296,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 30,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/c592f7d98c519decf5c14b86bb759adf.jpg",
+      "/assets/img/photo_gallery/photos/c592f7d98c519decf5c14b86bb759adf.jpg",
     title: "EFG",
     medium: "Oil on Canvas",
     size: "20x12",
     artistName: "Sachin Patil",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/150",
+    artistHref: "/artists",
     price: 250,
     likes: 35,
     views: 31,
@@ -310,12 +310,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 31,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/e259ea0058cc32b66329e572eaa974ed.jpg",
+      "/assets/img/photo_gallery/photos/e259ea0058cc32b66329e572eaa974ed.jpg",
     title: "KLM",
     medium: "Oil on Canvas",
     size: "20x12",
     artistName: "Sachin Patil",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/150",
+    artistHref: "/artists",
     price: 300,
     likes: 116,
     views: 49,
@@ -324,12 +324,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 17,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/2931eca690ec8edf155182a2889dc5d1.jpg",
+      "/assets/img/photo_gallery/photos/2931eca690ec8edf155182a2889dc5d1.jpg",
     title: "Landscape",
     medium: "Digital Painting",
     size: "9x9",
     artistName: "Sachin Patil",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/150",
+    artistHref: "/artists",
     price: 350,
     likes: 1,
     views: 11,
@@ -338,12 +338,12 @@ export const SPECIAL_COLLECTIONS: ArtworkItem[] = [
   {
     id: 19,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/photo_gallery/photos/731bf0ed41c562f029539f40bd1bf441.jpg",
+      "/assets/img/photo_gallery/photos/731bf0ed41c562f029539f40bd1bf441.jpg",
     title: "Boat",
     medium: "Digital Painting",
     size: "6x6",
     artistName: "Sachin Patil",
-    artistHref: "https://nashikartfoundation.com/demo/home/artists/150",
+    artistHref: "/artists",
     price: 500,
     likes: 88,
     views: 9,
@@ -355,50 +355,50 @@ export const GENRES: GenreItem[] = [
   {
     id: 73,
     title: "Photography",
-    icon: "https://nashikartfoundation.com/demo/assets/img/photo_gallery/32c524fb0cc55486392be0e930b1c25e.png",
-    href: "https://nashikartfoundation.com/demo/all_collection/73/0/0",
+    icon: "/assets/img/photo_gallery/32c524fb0cc55486392be0e930b1c25e.png",
+    href: "/gallery#genres",
   },
   {
     id: 74,
     title: "Sketch",
-    icon: "https://nashikartfoundation.com/demo/assets/img/photo_gallery/b6381fa3752da044925b82d0e68d9e40.png",
-    href: "https://nashikartfoundation.com/demo/all_collection/74/0/0",
+    icon: "/assets/img/photo_gallery/b6381fa3752da044925b82d0e68d9e40.png",
+    href: "/gallery#genres",
   },
   {
     id: 75,
     title: "Acrylic",
-    icon: "https://nashikartfoundation.com/demo/assets/img/photo_gallery/bf4101c834a288a30421ccb4b79dff46.png",
-    href: "https://nashikartfoundation.com/demo/all_collection/75/0/0",
+    icon: "/assets/img/photo_gallery/bf4101c834a288a30421ccb4b79dff46.png",
+    href: "/gallery#genres",
   },
   {
     id: 76,
     title: "Oil Painting",
-    icon: "https://nashikartfoundation.com/demo/assets/img/photo_gallery/dc0bdc890292031f237e5a31fb2d16db.png",
-    href: "https://nashikartfoundation.com/demo/all_collection/76/0/0",
+    icon: "/assets/img/photo_gallery/dc0bdc890292031f237e5a31fb2d16db.png",
+    href: "/gallery#genres",
   },
   {
     id: 77,
     title: "Water Color",
-    icon: "https://nashikartfoundation.com/demo/assets/img/photo_gallery/7fd9606560e88735b84abcfa141a865c.png",
-    href: "https://nashikartfoundation.com/demo/all_collection/77/0/0",
+    icon: "/assets/img/photo_gallery/7fd9606560e88735b84abcfa141a865c.png",
+    href: "/gallery#genres",
   },
   {
     id: 78,
     title: "Sculpture",
-    icon: "https://nashikartfoundation.com/demo/assets/img/photo_gallery/29d704124d9fe2de7bda73337584567b.png",
-    href: "https://nashikartfoundation.com/demo/all_collection/78/0/0",
+    icon: "/assets/img/photo_gallery/29d704124d9fe2de7bda73337584567b.png",
+    href: "/gallery#genres",
   },
   {
     id: 87,
     title: "Collage",
-    icon: "https://nashikartfoundation.com/demo/assets/img/photo_gallery/2c726976c867fd42a2d62d60ac9e77ca.jpg",
-    href: "https://nashikartfoundation.com/demo/all_collection/87/0/0",
+    icon: "/assets/img/photo_gallery/2c726976c867fd42a2d62d60ac9e77ca.jpg",
+    href: "/gallery#genres",
   },
   {
     id: 91,
     title: "Digital Art Work",
-    icon: "https://nashikartfoundation.com/demo/assets/img/photo_gallery/0c29009d15eb83dedbf85c65af4ea0a4.png",
-    href: "https://nashikartfoundation.com/demo/all_collection/91/0/0",
+    icon: "/assets/img/photo_gallery/0c29009d15eb83dedbf85c65af4ea0a4.png",
+    href: "/gallery#genres",
   },
 ];
 
@@ -458,7 +458,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     name: "Calvin Curtis",
     designation: "California",
     image:
-      "https://nashikartfoundation.com/demo/assets/img/feedback/f6e2718af6a774ac70aef00be8e137c0.jpg",
+      "/assets/img/feedback/f6e2718af6a774ac70aef00be8e137c0.jpg",
     text: "Wonderful Exhibit. Great presentation with a lot of interesting things I did not know about Egypt. There is always something to learn!",
   },
   {
@@ -466,7 +466,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     name: "Tillie Buchanan",
     designation: "California",
     image:
-      "https://nashikartfoundation.com/demo/assets/img/feedback/c365be59822b41bce4a283bf1ad19ec5.jpg",
+      "/assets/img/feedback/c365be59822b41bce4a283bf1ad19ec5.jpg",
     text: "Wonderful Exhibit. Great presentation with a lot of interesting things I did not know about Egypt. There is always something to learn!",
   },
   {
@@ -474,7 +474,7 @@ export const TESTIMONIALS: TestimonialItem[] = [
     name: "Glen Ford",
     designation: "California",
     image:
-      "https://nashikartfoundation.com/demo/assets/img/feedback/57935c3a51645dd5e2aec8799a98b396.jpg",
+      "/assets/img/feedback/57935c3a51645dd5e2aec8799a98b396.jpg",
     text: "Wonderful Exhibit. Great presentation with a lot of interesting things I did not know about Egypt. There is always something to learn!",
   },
 ];
@@ -489,8 +489,8 @@ export const MARATHI_BLOGS: BlogPost[] = [
     excerpt:
       "गोदावरी नदीच्या काठावर वसलेले, सोमेश्वर मंदिर नाशिकमधील सर्वात प्राचीन पवित्र मंदिरांपैकी एक आहे. हे भगवान शिव यांना समर्पित आहे आणि ते नेत्रदीपक पार्श्वभूमी आणि शांत वातावरणासाठी प्रसिध्द आहे. येथे भगवान हनुमानाची एक मूर्ती...",
     image:
-      "https://nashikartfoundation.com/demo/assets/img/blog_images/ab189447429f428f10fde0c309de0ffb.jpg",
-    href: "https://nashikartfoundation.com/demo/marathi_blog_details/3",
+      "/assets/img/blog_images/ab189447429f428f10fde0c309de0ffb.jpg",
+    href: "/blog#marathi-blog",
   },
 ];
 
@@ -498,26 +498,26 @@ export const ADVERTISEMENTS: AdItem[] = [
   {
     id: 4,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/news_images/73bc00ef5278e853ec3e9fcd2951f8af.jpg",
-    href: "https://nashikartfoundation.com/demo/advertisment_details/4",
+      "/assets/img/news_images/73bc00ef5278e853ec3e9fcd2951f8af.jpg",
+    href: "/contact",
   },
   {
     id: 3,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/news_images/0e2650c4875cff1db616cb6ecada5644.jpg",
-    href: "https://nashikartfoundation.com/demo/advertisment_details/3",
+      "/assets/img/news_images/0e2650c4875cff1db616cb6ecada5644.jpg",
+    href: "/contact",
   },
   {
     id: 2,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/news_images/9f3d777cdb56a68e1de7b0e1927d417d.jpg",
-    href: "https://nashikartfoundation.com/demo/advertisment_details/2",
+      "/assets/img/news_images/9f3d777cdb56a68e1de7b0e1927d417d.jpg",
+    href: "/contact",
   },
   {
     id: 1,
     image:
-      "https://nashikartfoundation.com/demo/assets/img/news_images/c8d1b1e6c3fbf03cf7fb48a897bc78e4.jpg",
-    href: "https://nashikartfoundation.com/demo/advertisment_details/1",
+      "/assets/img/news_images/c8d1b1e6c3fbf03cf7fb48a897bc78e4.jpg",
+    href: "/contact",
   },
 ];
 

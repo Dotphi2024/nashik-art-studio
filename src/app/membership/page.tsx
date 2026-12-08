@@ -1,3 +1,4 @@
+import Link from "next/link";
 import PageShell from "@/components/PageShell";
 import Reveal from "@/components/Reveal";
 import { Check, ArrowUpRight } from "lucide-react";
@@ -41,19 +42,19 @@ export default function MembershipPage() {
             </div>
 
             <div className="flex flex-wrap gap-4 pt-2">
-              <a
-                href="https://nashikartfoundation.com/demo/membership"
+              <Link
+                href="/contact"
                 className="magnetic-btn inline-flex items-center gap-2 bg-[#d94e34] px-8 py-4 text-xs font-bold uppercase tracking-[0.2em] text-white hover:bg-[#141e3c] hover:text-[#f9f5ec]"
               >
                 <span>Join Now</span>
                 <ArrowUpRight className="h-4 w-4" />
-              </a>
-              <a
-                href="https://nashikartfoundation.com/demo/contact"
+              </Link>
+              <Link
+                href="/contact"
                 className="magnetic-btn inline-flex items-center gap-2 border border-[#141e3c] px-7 py-4 text-xs font-bold uppercase tracking-[0.2em] text-[#141e3c] hover:bg-[#141e3c] hover:text-[#f9f5ec]"
               >
                 <span>Get Consultation</span>
-              </a>
+              </Link>
             </div>
           </Reveal>
 

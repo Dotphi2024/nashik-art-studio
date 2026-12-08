@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { ChevronRight, Quote, Plus } from "lucide-react";
 import {
   TESTIMONIALS,
@@ -76,13 +77,13 @@ export default function TestimonialsBlogAdsSection() {
               </h2>
             </div>
 
-            <a
-              href="https://nashikartfoundation.com/demo/all_english_blog"
+            <Link
+              href="/blog"
               className="magnetic-btn inline-flex items-center gap-2 border border-[#12182b] px-6 py-3 text-xs font-bold uppercase tracking-[0.2em] text-[#12182b] hover:bg-[#12182b] hover:text-[#f9f5ec] self-start sm:self-auto"
             >
               <span>View All Blog</span>
               <ChevronRight className="h-4 w-4 text-[#d94e34]" />
-            </a>
+            </Link>
           </Reveal>
         </div>
       </section>
@@ -174,13 +175,13 @@ export default function TestimonialsBlogAdsSection() {
           </div>
 
           <div className="text-center">
-            <a
-              href="https://nashikartfoundation.com/demo/all_marathi_blog"
+            <Link
+              href="/blog"
               className="editorial-link inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.2em] text-[#12182b] hover:text-[#d94e34] transition-colors"
             >
               <span>View All Blog</span>
               <ChevronRight className="h-4 w-4 text-[#d94e34]" />
-            </a>
+            </Link>
           </div>
         </div>
       </section>

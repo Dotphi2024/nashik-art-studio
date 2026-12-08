@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { ArrowUpRight, Sparkles } from "lucide-react";
 import { ASSETS } from "@/data/nashikArtData";
 import Reveal from "./Reveal";
@@ -100,13 +101,13 @@ export default function AboutSection() {
           </div>
 
           <div className="pt-3">
-            <a
-              href="https://nashikartfoundation.com/demo/about-us"
+            <Link
+              href="/about"
               className="magnetic-btn inline-flex items-center gap-2.5 bg-[#d94e34] px-8 py-4 text-xs font-bold uppercase tracking-[0.2em] text-white hover:bg-[#141e3c] hover:text-[#f9f5ec]"
             >
               <span>MORE DETAILS</span>
               <ArrowUpRight className="h-4 w-4" />
-            </a>
+            </Link>
           </div>
         </Reveal>
       </div>
