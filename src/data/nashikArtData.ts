@@ -131,16 +131,6 @@ export const NAV_ITEMS: NavItem[] = [
   {
     label: "Blog",
     href: "/blog",
-    children: [
-      {
-        label: "English Blog",
-        href: "/blog#blog",
-      },
-      {
-        label: "Marathi Blog",
-        href: "/blog#marathi-blog",
-      },
-    ],
   },
   {
     label: "Events",
